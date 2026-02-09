@@ -1,0 +1,51 @@
+/* layered elements + afsnit 1 */
+
+.grid_1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.afsnit1 {
+  grid-column: 2 / 3;
+}
+
+.container {
+  grid-column: 1 / 2;
+}
+
+/* galleri */
+
+.grid_1-1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr, 1fr, 1fr 1fr;
+  grid-template-rows: 1fr, 1fr 1fr;
+}
+
+.billed1 {
+  grid-column: 1 / 2;
+  grid-row: 1 / -1;
+  grid-row: 1 / span 2;
+}
+
+.billed2 {
+  grid-column: 2 / 4;
+}
+
+.billed3 {
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+}
+
+/* .billed4 {
+  grid-column: 3 / 4;
+  grid-row: 2 / 3;
+}
+
+.billed34 {
+  grid-column: 2 / 
+  grid-row: 2 / 3;
+} */
+
+/* .billed34 {
+  grid-column: 2 / 4;
+  grid-row: 2 / 3;
+} */

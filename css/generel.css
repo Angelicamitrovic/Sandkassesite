@@ -1,0 +1,244 @@
+/* header */
+body {
+  background-color: rgb(243, 236, 222);
+  margin: 3em;
+}
+header {
+  display: flex;
+  background-color: rgb(156, 166, 114);
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 2em;
+  border-radius: 1em;
+}
+
+/* logo */
+.logo {
+  padding-top: 1em;
+  padding-bottom: 1em;
+}
+
+.logo:hover {
+  cursor: pointer;
+}
+
+/* sidens titel */
+
+.sidetitel {
+  padding-left: 2em;
+  padding-right: 2em;
+  font-family: "Playfair Display", serif;
+  font-size: large;
+  font-weight: 600;
+  font-style: normal;
+  color: rgb(62, 89, 20);
+}
+
+/* menu */
+nav ul {
+  list-style: none;
+  text-align: center;
+  display: flex;
+  margin-right: 1em;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+}
+
+/* menu box */
+
+.menubox {
+  border-radius: 10pc;
+  background-color: rgb(214, 217, 138);
+  padding-left: 1.5em;
+  padding-right: 1.5em;
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+  margin: 1em;
+  font-family: "Padauk", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(62, 89, 20);
+}
+
+.menubox:hover {
+  background-color: rgb(246, 197, 63, 0.7);
+}
+
+/* hero sektion */
+
+.hero {
+  border: 3px, solid;
+  border-radius: 0.5em;
+  border-color: rgb(156, 166, 114);
+  margin: 1em;
+  padding-left: 3em;
+  padding-top: 2em;
+  padding-bottom: 15rem;
+}
+
+.herobilled img {
+  width: 500px;
+  height: 500px;
+  border: 20px, solid, rgb(156, 166, 114);
+  border-radius: 2em;
+}
+.herobilled {
+  padding-top: 2em;
+}
+
+.herotekst {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 800;
+  font-size: xxx-large;
+  font-style: normal;
+  color: rgb(246, 197, 63);
+  -webkit-text-stroke: 0.5px #000000;
+  position: absolute;
+  right: 53%;
+  bottom: 40%;
+}
+
+.paragraf1 {
+  position: absolute;
+  left: 15%;
+  bottom: 20%;
+  max-width: 30%;
+}
+
+/* afsnit */
+.afsnit1,
+.afsnit2,
+footer {
+  border: 3px, solid;
+  border-radius: 0.5em;
+  border-color: rgb(156, 166, 114);
+  background-color: rgb(156, 166, 114);
+  margin: 1em;
+  padding-left: 1em;
+}
+
+/* Container ->layered elements  */
+
+/* img */
+.plante {
+  width: 650px;
+  height: 400px;
+  border: 10px, solid, rgb(156, 166, 114);
+  border-radius: 2em;
+  margin-top: 1em;
+  margin: 1em;
+}
+
+.container {
+  position: relative;
+  text-align: center;
+  color: black;
+}
+
+/* billedtekst */
+.billedtekst {
+  position: absolute;
+  top: 50%;
+  right: 50%;
+  transform: translate(-50%, -50%);
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 800;
+  font-size: xx-large;
+  font-style: normal;
+  color: rgb(243, 236, 222);
+  -webkit-text-stroke: 1px #000000;
+  background-color: rgb(156, 166, 114);
+  border: 1px, solid, rgb(156, 166, 114);
+  border-radius: 1em;
+  padding-left: 1em;
+  padding-right: 1em;
+}
+
+/* afsnit 1 - overskrift */
+
+.afsnit1 {
+  padding-right: 1em;
+}
+
+.overskrift {
+  border: 2px, solid, rgb(243, 236, 222);
+  border-radius: 2em;
+  background-color: rgb(243, 236, 222);
+  padding-left: 1em;
+  padding-right: 1em;
+  padding-bottom: 0.2em;
+  font-family: "Playfair Display", serif;
+  color: rgb(62, 89, 20);
+  font-weight: 600;
+  font-style: normal;
+}
+
+.underoverskrift {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(62, 89, 20);
+}
+
+.paragraf1,
+.paragraf2,
+footer {
+  font-family: "Padauk", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  color: rgb(62, 89, 20);
+}
+
+.pil {
+  color: rgb(243, 236, 222);
+  font-size: 50px;
+  font-weight: 400;
+  padding-right: 0.5em;
+}
+
+.pil:hover {
+  cursor: pointer;
+  color: rgb(246, 197, 63);
+}
+.pogpil {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* underoverskrift2 */
+
+/* galleri billed 2-5 */
+
+.billed1 {
+  width: 500px;
+  height: 700px;
+  margin-left: 1em;
+  border: 10px, solid, rgb(156, 166, 114);
+  border-radius: 2em;
+}
+
+.billed2 {
+  width: 600px;
+  height: 300px;
+  border: 10px, solid, rgb(156, 166, 114);
+  border-radius: 2em;
+}
+
+.billed3 {
+  width: 300px;
+  height: 300px;
+  border: 10px, solid, rgb(156, 166, 114);
+  border-radius: 2em;
+}
+
+.billed4 {
+  width: 300px;
+  height: 300px;
+  border: 10px, solid, rgb(156, 166, 114);
+  border-radius: 2em;
+}
